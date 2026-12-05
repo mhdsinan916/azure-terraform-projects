@@ -46,15 +46,21 @@ resource "azurerm_linux_virtual_machine" "vm" {
     sku       = "server"
     version   = "latest"
   }
+
   custom_data = base64encode(<<-EOF
 #!/bin/bash
+set -e
+
 apt-get update -y
 apt-get install -y nginx
 
-echo '<h1>${each.value.html_message}' > /var/www/html/index.html
+cat > /var/www/html/index.html <<'HTML'
+${file("${path.root}/web/${each.key}/index.html")}
+HTML
 
 systemctl enable --now nginx
 EOF
   )
+
 }
 
