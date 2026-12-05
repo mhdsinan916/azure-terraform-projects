@@ -154,7 +154,7 @@ Terraform Configuration
 
 The following architecture diagram illustrates the Azure infrastructure deployed using Terraform. It represents the network design, virtual machine deployment, and Application Gateway traffic management.
 
-![Azure Application Gateway Architecture](screenshots/tfat)
+![Azure Application Gateway Architecture](screenshots/tfat.png)
 
 ## Terraform Modules
 
