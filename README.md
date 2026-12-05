@@ -70,3 +70,73 @@ Muhammed Sinan P
 Aspiring Azure Cloud Administrator | DevOps Engineer
 
 GitHub: https://github.com/mhdsinan916
+
+
+
+## Terraform Deployment Workflow
+
+Terraform is used to provision and manage Azure infrastructure using Infrastructure as Code (IaC).
+
+### 1. Terraform Initialization
+
+```bash
+terraform init
+```
+
+Initializes the Terraform working directory, downloads the required Azure provider plugins, and prepares the modules.
+
+**Screenshot:** `screenshots/tfinit.png`
+
+### 2. Terraform Validation
+
+```bash
+terraform validate
+```
+
+Validates Terraform configuration files and checks for syntax and configuration errors.
+
+**Screenshot:** `screenshots/04-terraform-validate.png`
+
+### 3. Terraform Plan
+
+```bash
+terraform plan
+```
+
+Generates an execution plan to review the Azure infrastructure changes before deployment.
+
+**Screenshot:** `screenshots/tfplan.png`
+                 `screenshots/tfplan1.png`
+
+### 4. Terraform Apply
+
+```bash
+terraform apply
+```
+
+Applies the Terraform configuration and provisions the planned Azure infrastructure resources.
+
+**Screenshot:** `screenshots/06-terraform-apply.png`
+
+### Terraform Workflow
+
+```text
+Terraform Configuration
+         |
+         v
+    terraform init
+         |
+         v
+   terraform validate
+         |
+         v
+    terraform plan
+         |
+         v
+    terraform apply
+         |
+         v
+  Azure Infrastructure
+```
+
+
