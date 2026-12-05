@@ -126,6 +126,8 @@ Applies the Terraform configuration and provisions the planned Azure infrastruct
 ### Terraform apply – Execution Screenshot
 
 ![Terraform apply](screenshots/tfapply.png)
+![Terraform apply](screenshots/tfpage1.png)
+![Terraform apply](screenshots/tfpage2.png)
 
 
 
@@ -149,8 +151,7 @@ Terraform Configuration
          v
   Azure Infrastructure
 
-![Terraform apply](tfpage1.png)
-![Terraform apply](tfpage2.png)
+
 ```
 
 
