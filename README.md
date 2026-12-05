@@ -85,7 +85,9 @@ terraform init
 
 Initializes the Terraform working directory, downloads the required Azure provider plugins, and prepares the modules.
 
-**Screenshot:** `screenshots/tfinit.png`
+### Terraform Init – Execution Screenshot
+
+![Terraform Init](screenshots/tfinit.png)
 
 ### 2. Terraform Validation
 
