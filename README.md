@@ -97,7 +97,10 @@ terraform validate
 
 Validates Terraform configuration files and checks for syntax and configuration errors.
 
-**Screenshot:** `screenshots/04-terraform-validate.png`
+### Terraform validation  – Execution Screenshot
+
+![Terraform validate](screenshots/tfinit.png)
+
 
 ### 3. Terraform Plan
 
@@ -107,8 +110,10 @@ terraform plan
 
 Generates an execution plan to review the Azure infrastructure changes before deployment.
 
-**Screenshot:** `screenshots/tfplan.png`
-                 `screenshots/tfplan1.png`
+### Terraform plan– Execution Screenshot
+
+![Terraform plan](screenshots/tfplan.png)
+![Terraform plan](screenshots/tfplan1.png)
 
 ### 4. Terraform Apply
 
@@ -118,7 +123,10 @@ terraform apply
 
 Applies the Terraform configuration and provisions the planned Azure infrastructure resources.
 
-**Screenshot:** `screenshots/06-terraform-apply.png`
+### Terraform apply – Execution Screenshot
+
+![Terraform apply](screenshots/apply.png)
+
 
 ### Terraform Workflow
 
