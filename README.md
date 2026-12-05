@@ -150,3 +150,68 @@ Terraform Configuration
 ```
 
 
+## Azure Architecture Diagram
+
+The following architecture diagram illustrates the Azure infrastructure deployed using Terraform. It represents the network design, virtual machine deployment, and Application Gateway traffic management.
+
+![Azure Application Gateway Architecture](screenshots/tfat)
+
+## Terraform Modules
+
+The project follows a modular Infrastructure as Code (IaC) approach to organize Azure resources into reusable Terraform modules.
+
+- **Resource Module:** Creates and manages the Azure Resource Group.
+- **VNet Module:** Provisions the Azure Virtual Network.
+- **Subnet Module:** Creates and configures dedicated subnets.
+- **VM Module:** Deploys Azure Virtual Machines.
+- **Application Gateway Module:** Configures Azure Application Gateway for application traffic management.
+
+This modular design improves code reusability, maintainability, and infrastructure management.
+
+
+## Variables and Outputs
+
+Terraform input variables are used to make the infrastructure configuration flexible and reusable. They allow resource names, Azure regions, network address spaces, subnet configurations, and virtual machine settings to be managed without hardcoding values throughout the Terraform configuration.
+
+Terraform output values expose important information about the deployed infrastructure, such as resource group details, virtual network information, virtual machine details, and Application Gateway information.
+
+This approach improves configuration management, reduces code duplication, and makes the infrastructure easier to maintain.
+
+## Terraform Deployment Workflow
+
+The Azure infrastructure is deployed using the Terraform workflow:
+
+1. **Terraform Init:** Initializes the working directory and downloads the required Azure provider.
+2. **Terraform Validate:** Checks the Terraform configuration for syntax and configuration errors.
+3. **Terraform Plan:** Reviews the proposed infrastructure changes before deployment.
+4. **Terraform Apply:** Creates and provisions the Azure resources defined in the configuration.
+
+### Commands
+
+```bash
+terraform init
+terraform validate
+terraform plan
+terraform apply
+```
+## Project Outcomes
+
+- Implemented modular Azure infrastructure using Terraform (Infrastructure as Code).
+- Automated the provisioning of Azure Resource Group, Virtual Network, Subnets, and Virtual Machines.
+- Configured Azure Application Gateway for application traffic management.
+- Used Terraform variables and outputs for flexible infrastructure configuration.
+- Organized infrastructure code into reusable modules.
+- Gained practical experience with Azure networking, compute resources, and Infrastructure as Code.
+
+  ## Technologies and Tools
+
+- **Cloud Platform:** Microsoft Azure
+- **Infrastructure as Code:** Terraform
+- **Configuration Language:** HashiCorp Configuration Language (HCL)
+- **Version Control:** Git and GitHub
+- **Operating System:** Linux
+- **Azure Services:** Resource Group, Virtual Network, Subnets, Virtual Machines, Application Gateway
+  ## Conclusion
+
+This project demonstrates the implementation of modular Azure cloud infrastructure using Terraform. It provides practical experience in Infrastructure as Code, Azure networking, virtual machine deployment, and Application Gateway configuration. The project highlights the use of reusable Terraform modules to build and manage cloud infrastructure in a structured and maintainable way.
+
